@@ -1,0 +1,107 @@
+﻿<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="WarehouseApp.Windows.LoginWindow" Title="Складской учет — Авторизация" Height="620" Width="850" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" Background="#EAE6E0" FontFamily="Segoe UI" Loaded="Window_Loaded">
+
+    <Window.Resources>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderBrush" Value="#D6CFC5"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+        <Style TargetType="PasswordBox">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderBrush" Value="#D6CFC5"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Height" Value="45"/>
+            <Setter Property="FontSize" Value="15"/>
+            <Setter Property="Background" Value="#766B5E"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Surface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="7" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" RecognizesAccessKey="True"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.85"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.65"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.42"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Margin="0">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Border Background="#514D47" Padding="32">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="▦" FontSize="64" Foreground="#D8C9B6"/>
+                <TextBlock Text="СКЛАДСКОЙ&#10;УЧЕТ" FontSize="30" FontWeight="Bold" Foreground="White" Margin="0,20,0,12"/>
+                <TextBlock Text="Товары • Накладные • Остатки" Foreground="#D9D0C4" TextWrapping="Wrap" FontSize="15"/>
+                <Border Background="#D8C9B6" Height="3" Width="48" HorizontalAlignment="Left" Margin="0,24,0,0"/>
+            </StackPanel>
+        </Border>
+        <Border Background="#F7F5F1" CornerRadius="15" Padding="28" VerticalAlignment="Center" Grid.Column="1" Margin="24">
+
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="20" ShadowDepth="2" Opacity="0.12"/>
+            </Border.Effect>
+
+            <StackPanel>
+
+                <TextBlock Text="СКЛАД" FontSize="20" FontWeight="Bold" Foreground="#625B53" HorizontalAlignment="Center"/>
+
+                <TextBlock Text="Складской учет" FontSize="29" FontWeight="Bold" Foreground="#514D47" HorizontalAlignment="Center" Margin="0,5,0,0"/>
+
+                <TextBlock x:Name="ModeText" Text="Вход в систему" FontSize="15" Foreground="#625B53" HorizontalAlignment="Center" Margin="0,5,0,25"/>
+
+                <StackPanel x:Name="FullNamePanel" Visibility="Collapsed">
+
+                    <TextBlock Text="ФИО" Foreground="#514D47" Margin="0,0,0,6"/>
+
+                    <TextBox x:Name="FullNameBox" MaxLength="200" Margin="0,0,0,15"/>
+
+                </StackPanel>
+
+                <TextBlock Text="Логин" Foreground="#514D47" Margin="0,0,0,6"/>
+
+                <TextBox x:Name="LoginBox" MaxLength="50" Margin="0,0,0,15"/>
+
+                <TextBlock Text="Пароль" Foreground="#514D47" Margin="0,0,0,6"/>
+
+                <PasswordBox x:Name="PasswordInput" MaxLength="128" Margin="0,0,0,20"/>
+
+                <Button x:Name="ActionButton" Content="Войти" IsDefault="True" Click="ActionButton_Click"/>
+
+                <TextBlock x:Name="StatusText" Foreground="#A64C48" TextWrapping="Wrap" TextAlignment="Center" Margin="0,15,0,0"/>
+
+                <TextBlock Text="Информационно-справочная система" FontSize="11" Foreground="#D4C9BB" HorizontalAlignment="Center" Margin="0,20,0,0"/>
+
+            </StackPanel>
+
+        </Border>
+
+    </Grid>
+</Window>

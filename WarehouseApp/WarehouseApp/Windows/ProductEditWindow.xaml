@@ -1,0 +1,119 @@
+﻿<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="WarehouseApp.Windows.ProductEditWindow" Title="Карточка товара" Width="580" Height="780" MinHeight="500" ResizeMode="CanResize" WindowStartupLocation="CenterOwner" Background="#EAE6E0" FontFamily="Segoe UI" Language="ru-RU">
+
+    <Window.Resources>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="36"/>
+            <Setter Property="Padding" Value="8,5"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,14"/>
+        </Style>
+
+        <Style TargetType="ComboBox">
+            <Setter Property="Height" Value="36"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,14"/>
+        </Style>
+
+        <Style TargetType="DatePicker">
+            <Setter Property="Height" Value="36"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Margin" Value="0,5,0,14"/>
+        </Style>
+
+        <Style TargetType="Button">
+            <Setter Property="Height" Value="38"/>
+            <Setter Property="Padding" Value="20,0"/>
+            <Setter Property="Background" Value="#766B5E"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Surface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="7" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="{TemplateBinding VerticalContentAlignment}" RecognizesAccessKey="True"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.85"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.65"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Surface" Property="Opacity" Value="0.42"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+    </Window.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+        <StackPanel Margin="25">
+
+            <TextBlock x:Name="TitleText" Text="Добавление товара" FontSize="28" FontWeight="Bold" Foreground="#514D47"/>
+
+            <TextBlock Text="Заполните основные сведения о товаре" Foreground="#625B53" Margin="0,5,0,20"/>
+
+            <Border Background="#F7F5F1" CornerRadius="10" Padding="20">
+
+                <StackPanel>
+
+                    <TextBlock Text="Наименование товара"/>
+
+                    <TextBox x:Name="NameBox" MaxLength="200"/>
+
+                    <TextBlock Text="Артикул"/>
+
+                    <TextBox x:Name="ArticleBox" MaxLength="50"/>
+
+                    <TextBlock Text="Категория"/>
+
+                    <ComboBox x:Name="CategoryBox" DisplayMemberPath="Name" SelectedValuePath="Id"/>
+
+                    <TextBlock Text="Цена за единицу, ₽"/>
+
+                    <TextBox x:Name="PriceBox" MaxLength="20"/>
+
+                    <TextBlock Text="Количество на складе"/>
+
+                    <TextBox x:Name="QuantityBox" Text="0" IsReadOnly="True" Background="#E5DED4" Foreground="#625B53" Margin="0,5,0,8"/>
+
+                    <Border Background="#ECE7DF" CornerRadius="6" Padding="10" Margin="0,0,0,15">
+
+                        <TextBlock Text="Количество товара изменяется только через приходные и расходные накладные." Foreground="#596C80" FontSize="12" TextWrapping="Wrap"/>
+
+                    </Border>
+
+                    <TextBlock Text="Дата поступления"/>
+
+                    <DatePicker x:Name="ReceivedDatePicker" SelectedDateFormat="Short"/>
+
+                    <TextBlock Text="Срок хранения до"/>
+
+                    <DatePicker x:Name="ShelfLifeDatePicker" SelectedDateFormat="Short" Margin="0,5,0,0"/>
+
+                </StackPanel>
+
+            </Border>
+
+            <TextBlock x:Name="ErrorText" Foreground="#A64C48" TextWrapping="Wrap" Margin="0,12,0,12"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+
+                <Button Content="Отмена" Background="#625B53" Margin="0,0,10,0" IsCancel="True"/>
+
+                <Button Content="Сохранить" Click="Save_Click"/>
+
+            </StackPanel>
+
+        </StackPanel>
+
+    </ScrollViewer>
+
+</Window>
