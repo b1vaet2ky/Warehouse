@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "WarehouseApp\\WarehouseApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WarehouseApi\\WarehouseApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

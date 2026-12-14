@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WarehouseApi/WarehouseApi.csproj" Id="1d1ddb72-a5cf-4645-835c-d63b80fefc75" />
+  <Project Path="WarehouseApp/WarehouseApp.csproj" />
+  <Project Path="WarehouseSecurity/WarehouseSecurity.csproj" Id="280d1bde-8ce4-4635-bf32-cff8b3bc785d" />
+</Solution>

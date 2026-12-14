@@ -1,0 +1,12 @@
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\bin\Release\net8.0\WarehouseSecurity.deps.json
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\bin\Release\net8.0\WarehouseSecurity.dll
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\bin\Release\net8.0\WarehouseSecurity.pdb
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.GeneratedMSBuildEditorConfig.editorconfig
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.AssemblyInfoInputs.cache
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.AssemblyInfo.cs
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.csproj.CoreCompileInputs.cache
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.dll
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\refint\WarehouseSecurity.dll
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\WarehouseSecurity.pdb
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\ref\WarehouseSecurity.dll
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseSecurity\obj\Release\net8.0\Warehous.DB4D64BA.Up2Date
