@@ -1,0 +1,20 @@
+﻿WarehouseApp
+
+
+winexe
+C#
+.cs
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseApp\obj\Release\net8.0-windows\win-x64\
+WarehouseApp
+none
+false
+TRACE;RELEASE;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP1_0_OR_GREATER;NETCOREAPP1_1_OR_GREATER;NETCOREAPP2_0_OR_GREATER;NETCOREAPP2_1_OR_GREATER;NETCOREAPP2_2_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Учеба\Курсовой прокет\WarehouseApp\WarehouseApp\WarehouseApp\App.xaml
+13705888855
+
+35456225762
+218-796935336
+WarehouseApp\MainWindow.xaml;WarehouseApp\Windows\ChangePasswordWindow.xaml;WarehouseApp\Windows\CustomersWindow.xaml;WarehouseApp\Windows\InvoiceCreateWindow.xaml;WarehouseApp\Windows\InvoicesWindow.xaml;WarehouseApp\Windows\LoginWindow.xaml;WarehouseApp\Windows\PartnerEditWindow.xaml;WarehouseApp\Windows\ProductEditWindow.xaml;WarehouseApp\Windows\ProductsWindow.xaml;WarehouseApp\Windows\StockReportWindow.xaml;WarehouseApp\Windows\SuppliersWindow.xaml;WarehouseApp\Windows\UserEditWindow.xaml;WarehouseApp\Windows\UsersWindow.xaml;
+
+False
+
